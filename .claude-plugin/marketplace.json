@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "dropshipping-product-research-for-dsers",
+  "description": "Dropshipping product research with DSers: find products and suppliers on AliExpress, 1688, and Alibaba.com, see what is being advertised on TikTok, compare cost, stock, and shipping to your market, and add your picks to your DSers Import List.",
+  "owner": {
+    "name": "lofder",
+    "url": "https://github.com/lofder"
+  },
+  "plugins": [
+    {
+      "name": "dropshipping-product-research-for-dsers",
+      "description": "Dropshipping product research with DSers: find products and suppliers on AliExpress, 1688, and Alibaba.com, see what is being advertised on TikTok, compare cost, stock, and shipping to your market, and add your picks to your DSers Import List.",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "lofder",
+        "url": "https://github.com/lofder"
+      },
+      "homepage": "https://github.com/lofder/dropshipping-product-research-for-dsers",
+      "repository": "https://github.com/lofder/dropshipping-product-research-for-dsers",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "dropshipping",
+        "dropship",
+        "dropshipper",
+        "dropshipping-product-research",
+        "product-research",
+        "product-sourcing",
+        "winning-products",
+        "trending-products",
+        "tiktok-ads",
+        "suppliers",
+        "find-suppliers",
+        "supplier-finder",
+        "aliexpress",
+        "aliexpress-dropshipping",
+        "alibaba",
+        "1688",
+        "dvan",
+        "dsers",
+        "dsers-mcp",
+        "ecommerce",
+        "mcp",
+        "shopify",
+        "wix",
+        "woocommerce",
+        "ebay",
+        "tiktok-shop",
+        "amazon",
+        "walmart",
+        "big-cartel",
+        "jumpseller",
+        "bigcommerce",
+        "shopline",
+        "lpqv"
+      ]
+    }
+  ]
+}
