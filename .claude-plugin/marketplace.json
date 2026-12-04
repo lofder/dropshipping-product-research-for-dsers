@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "dropshipping-product-research-for-dsers",
-  "description": "Dropshipping product research with DSers: find products and suppliers on AliExpress, 1688, and Alibaba.com, see what is being advertised on TikTok, compare cost, stock, and shipping to your market, and add your picks to your DSers Import List.",
+  "description": "Dropshipping product research with DSers: find products to sell and their suppliers on AliExpress, 1688, and Alibaba.com, spot trending products in TikTok ads, compare cost, stock, shipping, and margin for your market, and import your picks to your DSers Import List.",
   "owner": {
     "name": "lofder",
     "url": "https://github.com/lofder"
@@ -9,8 +9,8 @@
   "plugins": [
     {
       "name": "dropshipping-product-research-for-dsers",
-      "description": "Dropshipping product research with DSers: find products and suppliers on AliExpress, 1688, and Alibaba.com, see what is being advertised on TikTok, compare cost, stock, and shipping to your market, and add your picks to your DSers Import List.",
-      "version": "0.1.0",
+      "description": "Dropshipping product research with DSers: find products to sell and their suppliers on AliExpress, 1688, and Alibaba.com, spot trending products in TikTok ads, compare cost, stock, shipping, and margin for your market, and import your picks to your DSers Import List.",
+      "version": "0.1.1",
       "source": "./",
       "author": {
         "name": "lofder",
@@ -25,14 +25,15 @@
         "dropship",
         "dropshipper",
         "dropshipping-product-research",
+        "dropshipping-products",
+        "aliexpress-product-research",
         "product-research",
         "product-sourcing",
+        "product-finder",
         "winning-products",
         "trending-products",
         "tiktok-ads",
         "suppliers",
-        "find-suppliers",
-        "supplier-finder",
         "aliexpress",
         "aliexpress-dropshipping",
         "alibaba",
