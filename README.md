@@ -1,6 +1,6 @@
 # Dropshipping Product Research for DSers
 
-Dropshipping product research with DSers: find products to sell and their suppliers on AliExpress, 1688, and Alibaba, spot trending products in TikTok ads, compare cost, stock, shipping, and margin for your market, and import your picks to your DSers Import List.
+Find dropshipping products to sell and their suppliers on AliExpress, 1688, and Alibaba, spot trending products in TikTok ads, compare cost, stock, shipping, and margin for your market, and import your picks to your DSers Import List.
 
 Product research is the slow part of dropshipping: an idea from a TikTok ad, a dozen supplier pages, shipping costs that only show at checkout, and a spreadsheet to work out what a product really costs to land. This plugin does that work in one Claude conversation, with your own DSers account:
 
