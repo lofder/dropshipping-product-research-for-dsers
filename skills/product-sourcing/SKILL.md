@@ -5,7 +5,7 @@ license: MIT
 compatibility: "Requires the DSers connector and a DSers plan that includes MCP Connection."
 metadata:
   author: DSers
-  version: "0.1.5"
+  version: "0.1.6"
 ---
 
 # Product sourcing
@@ -55,7 +55,6 @@ Ask only for what changes the results, and use defaults for the rest:
 
 ### Find and compare suppliers
 
-```
 Sourcing
 - [ ] 1. Translate conditions into filters
 - [ ] 2. Search
@@ -63,7 +62,6 @@ Sourcing
 - [ ] 4. Get shipping to the market
 - [ ] 5. Compare and recommend
 - [ ] 6. Offer to import
-```
 
 1. If the user gave conditions such as ship-from, delivery time, or a category, get their values from `DSers:list_supplier_search_filters`.
 2. `DSers:search_supplier_products`. Results echo which filters took effect; say which ones did not apply. If one supplier platform fails and others answer, show what came back and name the gap.
