@@ -5,7 +5,7 @@ license: MIT
 compatibility: "Requires the DSers connector and a DSers plan that includes MCP Connection."
 metadata:
   author: DSers
-  version: "0.1.7"
+  version: "0.1.8"
 ---
 
 # Product sourcing
@@ -18,7 +18,7 @@ From "what should I sell?" to a shortlist of suppliers with real costs, and the 
 - Each tool's description gives its inputs, limits, and confirmation rules. Follow it; this skill adds the order of steps and what to show the user.
 - Report only what DSers tools returned in this conversation. Label anything you estimate or calculate. Never invent an ID, price, stock level, status, or result.
 - Before any change in DSers or in a store, show exactly what will change and wait for the user to agree in the chat. An app permission prompt is not that agreement.
-- Reading changes nothing and needs no agreement. Finish the reads a task needs before you ask the user anything, then ask everything at once.
+- Reading changes nothing, so make the reads a task needs without asking. Then ask for every decision the user has to make in one reply, with the options you found and the one you recommend. If a preview has open points, show it with those points marked instead of waiting for answers.
 - Send each change once. If the outcome is unclear, read the current state again instead of resending.
 - The user works in Claude, not in DSers. Never say you opened a page or clicked anything; give a link when the user has to finish a step in DSers.
 
@@ -28,7 +28,7 @@ From "what should I sell?" to a shortlist of suppliers with real costs, and the 
 |---|---|---|
 | Ideas | `DSers:list_featured_product_collections` | Curated themes when the user has no product in mind |
 | TikTok ads | `DSers:search_tiktok_ads` | Featured TikTok ads by keyword, country, or industry, with links, descriptions, and engagement |
-| Filters | `DSers:list_supplier_search_filters` | Turn "ships from the US", "under $10", a category, or a carrier into search values |
+| Filters | `DSers:list_supplier_search_filters` | Turn "ships from the US", "under $15", a category, or a carrier into search values |
 | Search | `DSers:search_supplier_products` | Supplier products by keyword or public image link |
 | Detail | `DSers:get_supplier_product`, `DSers:batch_get_supplier_products` | Variants, stock, prices, availability for a destination; the batch tool reads up to 10 products from one supplier platform |
 | Shipping | `DSers:list_supplier_product_shipping_methods_and_cost`, `DSers:batch_quote_supplier_freight` | Shipping methods, cost, and time to a country; the batch tool quotes up to 10 products for one destination |
@@ -54,14 +54,6 @@ Ask only for what changes the results, and use defaults for the rest:
 3. When the user picks a theme, an ad, or a direction, search suppliers for it (next workflow). A list of themes or ads alone does not answer the question; end with real products.
 
 ### Find and compare suppliers
-
-Sourcing
-- [ ] 1. Translate conditions into filters
-- [ ] 2. Search
-- [ ] 3. Shortlist 3–5 and read details
-- [ ] 4. Get shipping to the market
-- [ ] 5. Compare and recommend
-- [ ] 6. Offer to import
 
 1. If the user gave conditions such as ship-from, delivery time, or a category, get their values from `DSers:list_supplier_search_filters`.
 2. `DSers:search_supplier_products`. Results echo which filters took effect; say which ones did not apply. If one supplier platform fails and others answer, show what came back and name the gap.
